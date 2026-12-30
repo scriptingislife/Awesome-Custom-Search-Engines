@@ -47,6 +47,7 @@
 "Social media","Reddit","reddit","https://reddit.com/search?q=%s","Use the Reddit Search"
 "Social media","Twitter","tw","https://twitter.com/search?q=%s","Search Twitter"
 "Software","AlternativeTo Software","altern","https://alternativeto.net/browse/search/?q=%s",""
+"Technology","Altworthy","altworthy","https://altworthy.com/search?q=%s","Compare alternatives to Big Tech apps by ownership and price"
 "Technology","Docker Hub Image","dh","https://hub.docker.com/search?q=%s&type=image","Search for container images"
 "Technology","Epoch Converter - Epoch to Date","epoch","https://www.epochconverter.com/?source=searchbar&q=%s",""
 "Technology","File Extensions","extension","https://fileinfo.com/extension/%s","Get details on a file extension"
